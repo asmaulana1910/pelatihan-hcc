@@ -5,4 +5,4 @@ if nilai_mhs2 > 80:
 elif nilai_mhs2 > 70:
     print("Nilai anda : B brok")
 else :
-    print("yah anda gagal, dapat nilai C")
+    print("yah anda gagal, dapatt nilai C")
